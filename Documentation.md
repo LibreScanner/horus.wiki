@@ -38,7 +38,7 @@ sudo usermod -a -G dialout $USER
 Horus 0.1.1 works in 7, 8 and 8.1
 
 * [Camera driver](http://support.logitech.com/en_us/product/hd-webcam-c270)
-* [Horus executable]()
+* [Horus executable](http://storage.googleapis.com/bq-horus/releases/Horus_0.1.1.exe)
 
 ## Videos
 
