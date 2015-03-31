@@ -9,12 +9,10 @@ Related to this device, Ciclop, a full DIY 3D Scanner, has been developed also f
 ## DIWO posts
 
 * [Presentation](http://diwo.bq.com/en/presentacion-ciclop-horus/)  [[es](http://diwo.bq.com/presentacion-ciclop-horus/)]
-
 * [3D Design](http://diwo.bq.com/en/ciclop-released/)  [[es](http://diwo.bq.com/ciclop-released/)]
 * [Electronics](http://diwo.bq.com/en/zum-scan-released/)  [[es](http://diwo.bq.com/zum-scan-released/)]
 * [Firmware](http://diwo.bq.com/en/horus-fw-released/)  [[es](http://diwo.bq.com/horus-fw-released/)]
 * [Software](http://diwo.bq.com/en/horus-released/)  [[es](http://diwo.bq.com/horus-released/)]
-
 * [Documentations](http://diwo.bq.com/en/documentation-ciclop-and-horus/) [[es](http://diwo.bq.com/documentation-ciclop-and-horus/)]
 
 ## Tutorials
