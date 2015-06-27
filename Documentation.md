@@ -97,4 +97,4 @@ sudo make install
 ##### Scan dark objects
 [![Ciclop - Escaneando objetos oscuros](http://img.youtube.com/vi/lfti5pCYxR4/2.jpg)](http://www.youtube.com/watch?v=lfti5pCYxR4)
 ##### Scan red objects
-      [![Ciclop - Escaneando objetos rojos](http://img.youtube.com/vi/ToPjXYR3Iks/2.jpg)](http://www.youtube.com/watch?v=ToPjXYR3Iks)
+[![Ciclop - Escaneando objetos rojos](http://img.youtube.com/vi/ToPjXYR3Iks/2.jpg)](http://www.youtube.com/watch?v=ToPjXYR3Iks)
