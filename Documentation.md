@@ -81,7 +81,5 @@ sudo make install
 
 ## Videos
 
-[![Calibración Ciclop mediante Wizard](http://img.youtube.com/vi/yCIbQQu2mFk/0.jpg)](http://www.youtube.com/watch?v=yCIbQQu2mFk)
+[![Calibración Ciclop mediante Wizard](http://img.youtube.com/vi/yCIbQQu2mFk/1.jpg)](http://www.youtube.com/watch?v=yCIbQQu2mFk)
 
-
-(coming soon)
