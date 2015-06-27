@@ -83,8 +83,18 @@ sudo make install
 
 #### Calibration
 
-[![Calibración Ciclop mediante Wizard](http://img.youtube.com/vi/yCIbQQu2mFk/2.jpg)](http://www.youtube.com/watch?v=yCIbQQu2mFk)     [![Calibración Ciclop mediante banco de trabajo Calibración](http://img.youtube.com/vi/egFqGi84SCM/2.jpg)](http://www.youtube.com/watch?v=egFqGi84SCM)
+##### Wizard
+[![Calibración Ciclop mediante Wizard](http://img.youtube.com/vi/yCIbQQu2mFk/2.jpg)](http://www.youtube.com/watch?v=yCIbQQu2mFk)
+##### Advanced Calibration
+[![Calibración Ciclop mediante banco de trabajo Calibración](http://img.youtube.com/vi/egFqGi84SCM/2.jpg)](http://www.youtube.com/watch?v=egFqGi84SCM)
 
 #### Scanning
 
-[![Ajuste Ciclop durante el escaneo](http://img.youtube.com/vi/G26KSaKQfWQ/2.jpg)](http://www.youtube.com/watch?v=G26KSaKQfWQ)    [![Ciclop - Escaneando objetos claros](http://img.youtube.com/vi/ccW__z8OA6A/2.jpg)](http://www.youtube.com/watch?v=ccW__z8OA6A)    [![Ciclop - Escaneando objetos oscuros](http://img.youtube.com/vi/lfti5pCYxR4/2.jpg)](http://www.youtube.com/watch?v=lfti5pCYxR4)    [![Ciclop - Escaneando objetos rojos](http://img.youtube.com/vi/ToPjXYR3Iks/2.jpg)](http://www.youtube.com/watch?v=ToPjXYR3Iks)
+##### Parameter adjustment
+[![Ajuste Ciclop durante el escaneo](http://img.youtube.com/vi/G26KSaKQfWQ/2.jpg)](http://www.youtube.com/watch?v=G26KSaKQfWQ)
+##### Scan light objects
+[![Ciclop - Escaneando objetos claros](http://img.youtube.com/vi/ccW__z8OA6A/2.jpg)](http://www.youtube.com/watch?v=ccW__z8OA6A)
+##### Scan dark objects
+[![Ciclop - Escaneando objetos oscuros](http://img.youtube.com/vi/lfti5pCYxR4/2.jpg)](http://www.youtube.com/watch?v=lfti5pCYxR4)
+##### Scan red objects
+[![Ciclop - Escaneando objetos rojos](http://img.youtube.com/vi/ToPjXYR3Iks/2.jpg)](http://www.youtube.com/watch?v=ToPjXYR3Iks)
