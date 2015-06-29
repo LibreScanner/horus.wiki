@@ -50,7 +50,10 @@ sudo apt-get install cmake git libgtk2.0-dev pkg-config libavcodec-dev libavform
 sudo apt-get install python-dev python-numpy libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libjasper-dev libdc1394-22-dev libv4l-dev libeigen3-dev
 ```
 
-NOTE: for RPi2 it is needed not to install and build "tbb" libraries adding "-D BUILD_TBB=ON" into cmake.
+NOTE: for RPi2 it is needed not to install and build "tbb" libraries adding to cmake
+```
+-D BUILD_TBB=ON
+```
 
 #### Getting source code
 
