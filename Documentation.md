@@ -17,29 +17,7 @@ Related to this device, Ciclop, a full DIY 3D Scanner, has been developed also f
 
 ## Tutorials
 
-### Install on Ubuntu
-
-Horus 0.1.1 works in 14.04 and 14.10.
-
-```
-sudo add-apt-repository ppa:bqopensource/opencv
-sudo add-apt-repository ppa:bqopensource/horus
-sudo apt-get update
-sudo apt-get install horus
-```
-
-If user has no access to serial port, execute:
-
-```
-sudo usermod -a -G dialout $USER
-```
-
-### Install on Windows
-
-Horus 0.1.1 works in 7, 8 and 8.1
-
-* [Camera driver](http://support.logitech.com/en_us/product/hd-webcam-c270)
-* [Horus executable](http://storage.googleapis.com/bq-horus/releases/Horus_0.1.1.exe)
+* [Horus Installation](https://github.com/bq/horus#installation)
 
 ### Build custom OpenCV
 
