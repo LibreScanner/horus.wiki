@@ -6,7 +6,7 @@ The Ciclop Google Group is a good first stop for a general inquiry about Horus. 
 
 ## GitHub
 
-[Horus issues (waffle)](https://waffle.io/bq/horus)
+[Horus issues (waffle)](https://waffle.io/bqlabs/horus)
 
 If you spot a bug, then please raise an issue in our main GitHub project; likewise if you have developed a cool new feature, improvement or migration in your Horus fork, then send us a pull request!
 
